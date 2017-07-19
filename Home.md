@@ -44,7 +44,7 @@ Mark Sturdevant
 1. The developer loads the provided notebook, which is run on a PowerAI system.
 2. A provided example dataset demonstrates a use case of recognizing images of houses with pools vs. houses without pools.
 3. The notebook uses TensorFlow's Inception model and retraining example to leverage the existing model and build a custom classifier.
-4. Lastly, the notebook uses TensorFlow and Machine Learning to develop models and predictions.
+4. Lastly, the notebook compares results using the original model and the new model.
 
 # Included components
 
@@ -62,4 +62,5 @@ Mark Sturdevant
 * TBD
 
 # Links
+
 * [Tensorflow Tutorials](https://www.tensorflow.org/tutorials/image_retraining) How to Retrain Inception's Final Layer for New Categories
