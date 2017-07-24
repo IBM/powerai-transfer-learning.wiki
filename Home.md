@@ -37,6 +37,12 @@ Mark Sturdevant
 
 # Overview
 
+Transfer learning is the process of taking a pre-trained model (the weights and parameters of a network that has been trained on a large dataset by somebody else) and “fine-tuning” the model with your own dataset. The idea is that this pre-trained model will act as a feature extractor. You will remove the last layer of the network and replace it with your own classifier (depending on what your problem space is). You then freeze the weights of all the other layers and train the network normally (Freezing the layers means not changing the weights during gradient descent/optimization). For this experiment we used Google's Inception-V3 pretrained model for Image Classification. This model consists of two parts:
+
+Feature extraction part with a convolutional neural network.
+Classification part with fully-connected and softmax layers.
+The pre-trained Inception-v3 model achieves state-of-the-art accuracy for recognizing general objects with 1000 classes. The model extracts general features from input images in the first part and classifies them based on those features in the second part. We will use this pre-trained model and re-train it it to classify houses with or without swimming pools.
+
 # Flow
 
 ![](https://github.com/IBM/powerai-transfer-learning/blob/master/doc/source/images/architecture.png)
