@@ -33,7 +33,7 @@ Mark Sturdevant
 
 # Video
 
-* TBD
+* https://www.youtube.com/watch?v=S3jdmKrERrE
 
 # Overview
 
