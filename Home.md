@@ -67,7 +67,7 @@ The pre-trained Inception-v3 model achieves state-of-the-art accuracy for recogn
 
 # Blog
 
-* TBD
+* https://developer.ibm.com/code/?p=18652
 
 # Links
 
